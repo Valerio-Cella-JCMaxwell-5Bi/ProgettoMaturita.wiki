@@ -7,4 +7,5 @@ Le ore necessarie per sviluppare il nostro progetto sono circa 415 ore:
 Passaggi: <br>
 - Creazione Sprite; 
 - Inizio creazione del gioco su Unity e contemporaneamente apprendimento attraverso tutorial sul suo funzionamento; 
+- Creazione di Script per consentire il funzionamento del gioco;
 - Fine creazione del gioco (si spera...). <br>
