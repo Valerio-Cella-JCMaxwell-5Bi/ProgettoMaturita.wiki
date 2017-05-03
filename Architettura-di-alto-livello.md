@@ -7,14 +7,19 @@ Il gioco in questione, "Stranger Things", è suddiviso in quattro scene(chiamate
 ## Menu
 
 In questa prima scena, sarà possibile decidere cosa fare, come iniziare il gioco oppure uscire.
+<img src="https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/Immagini/menu.png"
 
 ## Scelta dei personaggi
 
 In questa seconda scena, sarà possibile scegliere il personaggio con cui giocare, cliccandoci sopra( per il momento è possibile utilizzarne soltanto uno).
 
+<img src="https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/Immagini/chooseyourhero.png?raw=true"
+
 ## Game
 
 In questa terza scena, invece, si potrà controllare il personaggio scelto, giocando.
+
+<img src="https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/Immagini/game.png"
 
 
 
