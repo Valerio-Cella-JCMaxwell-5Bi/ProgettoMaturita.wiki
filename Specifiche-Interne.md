@@ -7,15 +7,15 @@
   <li>Uso del linguaggio C#</li>
 </ul>
 
-Architettura di alto livello
+## Architettura di alto livello
 
 Il gioco in questione, "Stranger Things", è suddiviso in quattro scene(chiamate così in Unity), ciascuna delle quali ha una propria funzione. In allegato gli screen con le loro funzioni.
 
-Menu
+## Menu
 
 In questa prima scena, sarà possibile decidere cosa fare, come iniziare il gioco oppure uscire. <img src="https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/Immagini/menu.png"
 
-Scelta dei personaggi
+## Scelta dei personaggi
 
 In questa seconda scena, sarà possibile scegliere il personaggio con cui giocare, cliccandoci sopra ( per il momento è possibile utilizzarne soltanto uno).
 
@@ -23,7 +23,7 @@ In questa seconda scena, sarà possibile scegliere il personaggio con cui giocar
 
 EDIT: Questa scena è stata inglobata all'interno della scena Menu, con l'aggiunta della descrizione dei personaggi
 
-Game
+## Game
 
 In questa terza scena, invece, si potrà controllare il personaggio scelto, giocando.
 
@@ -31,6 +31,6 @@ In questa terza scena, invece, si potrà controllare il personaggio scelto, gioc
 
 EDIT: Aggiunta la vita del personaggio
 
-Game Over
+## Game Over
 
 In questa scena, quando la vita del personaggio arriverà a 0, il gioco andrà appunto in game over, e quindi, il giocatore potrà scegliere se riprovare o uscire dal gioco, appunto rispondendo al classico " Try again ?" se il giocatore risponderà sì, verrà ricaricata la scena game, se invece verrà premuto il tasto no, si uscirà dal gioco.
