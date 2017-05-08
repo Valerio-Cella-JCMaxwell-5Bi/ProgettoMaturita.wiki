@@ -11,9 +11,11 @@ In questa prima scena, sarà possibile decidere cosa fare, come iniziare il gioc
 
 ## Scelta dei personaggi
 
-In questa seconda scena, sarà possibile scegliere il personaggio con cui giocare, cliccandoci sopra( per il momento è possibile utilizzarne soltanto uno).
+In questa seconda scena, sarà possibile scegliere il personaggio con cui giocare, cliccandoci sopra ( per il momento è possibile utilizzarne soltanto uno).
 
 <img src="https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/Immagini/chooseyourhero.png?raw=true"
+
+EDIT: Questa scena è stata inglobata all'interno della scena Menu, con l'aggiunta della  descrizione dei personaggi
 
 ## Game
 
