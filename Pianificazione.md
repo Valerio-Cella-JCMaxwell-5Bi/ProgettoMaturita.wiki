@@ -9,3 +9,19 @@ Passaggi: <br>
 - Inizio creazione del gioco su Unity e contemporaneamente apprendimento attraverso tutorial sul suo funzionamento; 
 - Creazione di Script per consentire il funzionamento del gioco;
 - Fine creazione del gioco (si spera...). <br>
+
+## Documenti pianificazione
+
+[GANT](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/Gant.pdf) <br>
+[MATRICE RESPONSABILITA](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/Matrice%20delle%20Responsabilità.pdf)<br>
+[PID](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/PID.pdf)<br>
+[RISORSE](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/Risorse.pdf)
+
+ 
+Per motivi di spazio, la wbs è stata così suddivisa in tre immagini. 
+
+[WBS1](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part1.pdf)<br>
+[WBS2](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part2.pdf)<br>
+[WBS3](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part3.pdf)
+
+
