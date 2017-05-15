@@ -8,8 +8,8 @@
 [RISORSE](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/Risorse.pdf)
 
  
-Per motivi di spazio, la WBS e il PERT sono stati suddivisi in tre immagini:
-[WBS](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part1.pdf)<br>
+Per motivi di spazio, la WBS e il PERT sono stati suddivisi in tre immagini:<br>
+[WBS1](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part1.pdf)<br>
 [WBS2](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part2.pdf)<br>
 [WBS3](https://github.com/Valerio-Cella-JCMaxwell-[WB3]5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part3.pdf)<br>
 
