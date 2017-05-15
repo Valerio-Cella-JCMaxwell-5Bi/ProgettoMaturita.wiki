@@ -18,10 +18,10 @@ Per motivi di spazio, la WBS e il PERT sono stati suddivisi in tre immagini:<br>
 [PERT3](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/PERT/PERT3.pdf)
 ## Tempistiche
 
-Le ore necessarie per sviluppare il nostro progetto sono circa 415 ore:
-- 400 ore sono dedicate esclusivamente allo sviluppo del progetto;
-- 10 ore sono dedicate allo studio di Unity;
-- 5 ore sono dedicate allo sviluppo e alla creazione più dettagliata della documentazione. <br>
+Le ore necessarie per sviluppare il nostro progetto sono circa 640 ore:
+- 600 ore sono dedicate esclusivamente allo sviluppo del progetto;
+- 30 ore sono dedicate allo studio di Unity;
+- 10 ore sono dedicate allo sviluppo e alla creazione più dettagliata della documentazione. <br>
 - Contiamo di collegarlo con alcune materie, tra cui Gestione&Progetto, Informatica e inglese*
 
 
