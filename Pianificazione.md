@@ -12,7 +12,11 @@ Per motivi di spazio, la wbs è stata così suddivisa in tre immagini.
 
 [WBS](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part1.pdf)<br>
 [WBS2](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part2.pdf)<br>
-[WBS3](https://github.com/Valerio-Cella-JCMaxwell-[WB3]5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part3.pdf)
+[WBS3](https://github.com/Valerio-Cella-JCMaxwell-[WB3]5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part3.pdf)<br>
+
+[PERT1](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/PERT/PERT1.pdf)<br>
+[PERT2](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/PERT/PERT2.pdf)<br>
+[PERT3](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/PERT/PERT3.pdf)
 ## Tempistiche
 
 Le ore necessarie per sviluppare il nostro progetto sono circa 415 ore:
