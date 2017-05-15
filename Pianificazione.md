@@ -11,8 +11,8 @@
 Per motivi di spazio, la wbs è stata così suddivisa in tre immagini. 
 
 [WBS1](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part1.pdf)<br>
-[WBS2](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part2.pdf)<br>
-[WBS3](https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part3.pdf)
+(https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part2.pdf)<br>
+(https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/DOCUMENTAZIONE_PIANIFICAZIONE/WBS/WBS_part3.pdf)
 
 ## Tempistiche
 
