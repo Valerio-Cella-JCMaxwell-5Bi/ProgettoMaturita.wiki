@@ -1,12 +1,13 @@
 # Architettura di dettaglio
 
-Abbiamo realizzato il videogioco Stranger Things, utilizzando il motore grafico 2D, perché ci sembrava il più comodo da usare.
-Prima di tutto, abbiamo cominciato con la creazione dei personaggi. Utilizzando Piskel, sono stati creati quattro personaggi con annesse animazioni, impiegando sulle 2-3 ore ciascuno, per un totale di circa 10. 
+Abbiamo realizzato il videogioco Stranger Things, utilizzando il motore grafico Unity 2D, perché ci sembrava il più comodo da usare.
+Prima di tutto, abbiamo cominciato con la creazione dei personaggi. Utilizzando Piskel, sono stati creati quattro personaggi con annesse animazioni, impiegando sulle 5 ore ciascuno, per un totale di circa 30. 
 Una volta creati i personaggi, siamo passati alla creazione vera e propria del videgioco  su Unity. 
-Abbiamo suddiviso il lavoro in Unity in tre scene con annessi scripts:
+Abbiamo suddiviso il lavoro in Unity in tre scene con annessi script:
 ## Scene
 
-<b>Menu principale</b> : In questa prima scena, abbiamo inserito una sorta di sfondo, con il titolo del gioco "Stranger Things", con in basso i personaggi principali, ed a sinitra i bottoni, ossia : Play, Load, Option ed Exit. 
+<b>Menu principale</b> : In questa prima scena, abbiamo inserito una sorta di sfondo, con il titolo del gioco "Stranger Things", con in basso i personaggi principali, ed a sinitra i bottoni, ossia : Play, Load, Option ed Exit.
+In questa scena, abbiamo anche aggiunto la scelta personaggi con relativa descrizione.
 
 <b>Gioco :</b> In questa scena, si verrà portati all'interno del gioco vero e proprio, in cui si potrà controllare il personaggio e interagire con l'ambiente circostante(terreno). Il giocatore si muoverà su un terreno creato nello stesso Canvas del personaggio.
 
@@ -16,9 +17,7 @@ Abbiamo suddiviso il lavoro in Unity in tre scene con annessi scripts:
 
 Ognuna delle già citate scene ha degli script, che sono i seguenti:
 
-Camera: Questo script consentirà di avere appunto una telecamera, che seguirà i movimenti del giocatore.
-
-<b>ChooseYourHero:</b> Questo script, situato all'interno della scena " Menu principale " servirà a selezionare il personaggio desiderato. Una volta cliccato su di esso, il gioco si avvierà appunto con il personaggio scelto in precedenza.
+Camera: Questo script consentirà di avere appunto una telecamera, che seguirà i movimenti del giocatore
 
 <b>Menu</b>: Questo script, situato anch'esso all'interno della scena " menu principale" permetterà ai bottoni Play, options, load e quit di funzionare, e quindi cliccando su uno di questi pulsanti, succederà qualcosa di diverso, per esempio, cliccando su play, il gioco si avvierà.
 
