@@ -29,8 +29,7 @@ Camera: Questo script consentirà di avere appunto una telecamera, che seguirà 
 
 <b>GameOver:</b> Questo script, situato nella scena GameOver, consentirà come detto nella descrizione dell'omonima scena, di scegliere se ricominciare o meno il gioco cliccando su yes/no alla domanda "Try Again?"
 
-Dopo la creazione delle attuali scene e Scripts, abbiamo aggiunto la colonna sonora della serie TV a cui il gioco è ispirato in 8bit.
-
+Dopo la creazione delle attuali scene e Scripts, abbiamo aggiunto la colonna sonora in 8 bit della serie TV a cui il gioco è ispirato.
 
 
 
