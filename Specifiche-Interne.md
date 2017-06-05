@@ -27,7 +27,7 @@ EDIT: Questa scena è stata inglobata all'interno della scena Menu, con l'aggiun
 
 In questa terza scena, invece, si potrà controllare il personaggio scelto, giocando.
 
-<img src="https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/Immagini/game.png"
+<img src="https://github.com/Valerio-Cella-JCMaxwell-5Bi/ProgettoMaturita/blob/master/Immagini/game.PNG"
 
 EDIT: Aggiunta la vita del personaggio
 
