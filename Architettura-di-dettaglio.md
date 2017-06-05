@@ -1,4 +1,8 @@
 # Architettura di dettaglio
+## Trama
+A Hawkins, nell'Indiana, vivevano un gruppo composto da quattro amici (Mike, Dustin, Will e Lucas), un giorno Will sparisce a causa di circostanze paranormali e il gruppo inizia a cercarlo. 
+Durante le ricerche, i tre finiscono in un bosco, all'interno del quale incontrano Eleven, una ragazza della loro età che è stata sottoposta a vari esperimenti governativi, che le hanno fatto sviluppare poteri psichici. Da quel momento la ragazza si unirà alle ricerche con il resto del gruppo.
+Una notte vanno a cercare Will in un bosco, e vengono attaccati da una strana creatura, e da quel momento si separano e inziano a vagare da soli nel bosco.
 
 Abbiamo realizzato il videogioco Stranger Things, utilizzando il motore grafico Unity 2D, perché ci sembrava il più comodo da usare.
 Prima di tutto, abbiamo cominciato con la creazione dei personaggi. Utilizzando Piskel, sono stati creati quattro personaggi con annesse animazioni, impiegando sulle 5 ore ciascuno, per un totale di circa 30. 
